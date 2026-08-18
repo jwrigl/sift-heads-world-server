@@ -1,0 +1,4 @@
+venv/
+saves.db
+__pycache__/
+*.pyc
